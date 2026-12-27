@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo notSyncedInMultiplayer="true">
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/Windows/ExtraInfoRepairMarkers.dll" Targets="Client" Platforms="Windows" />
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/Linux/ExtraInfoRepairMarkers.dll" Targets="Client" Platforms="Linux" />
+  <MainAssemblyInfo AssemblyPath="%ModDir%/bin/Mac/ExtraInfoRepairMarkers.dll" Targets="Client" Platforms="Mac" />
+</PluginInfo>

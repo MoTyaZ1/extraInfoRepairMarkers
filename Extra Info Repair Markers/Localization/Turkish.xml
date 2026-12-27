@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Turkish" nowhitespace="false" translatedname="Türkçe">
+  <MoreInfoRepair.Hud.Enabled>Onarım · Açık</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Onarım · Kapalı</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Mod devre dışı</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Geçici</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Taşımak için sürükle</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Modun onarım işaretlerini gösterir veya gizler. Modun göstergeleri gizliyken oyun standart onarım işaretlerini gösterir.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Onarım işareti ayarları</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Onarım işareti düğmesini sürükleyin. İptal etmek için sağ tıklayın veya Esc tuşuna basın.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Onarım işaretleri</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Tuşla göster</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Modun işaretlerini yalnızca atanan tuş basılıyken gösterir. Bu modda standart onarım işaretleri gizlenir.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>Yalnızca görüş hattında</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Yalnızca karakterinizin doğrudan görebildiği cihazlarda işaret gösterir. Şeffaf cam işaretleri engellemez.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Yalnızca denizaltı içinde</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Karakteriniz denizaltının dışındayken göstergeleri gizler.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Ekran dışı işaretler</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Ekran kenarında, hasarlı cihazın yönünü gösteren bir dişli ve ok görüntüler.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Tuş</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Tıklayın ve yeni bir tuşa basın. İptal etmek için Esc tuşuna basın.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Bir tuşa basın…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.KeyLeft>Sol [key]</MoreInfoRepair.Panel.KeyLeft>
+  <MoreInfoRepair.Panel.KeyRight>Sağ [key]</MoreInfoRepair.Panel.KeyRight>
+  <MoreInfoRepair.Panel.Move>Araç çubuğunu taşı</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Konumu sıfırla</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>Modu etkinleştir</Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>HUD düğmesi stili</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Standart</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Eski (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Onarım: AÇIK</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Onarım: KAPALI</MoreInfoRepair.Legacy.Hidden>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>HUD düğmesi boyutu</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>%75</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>%100</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>%125</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>%150</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>Onarım işareti görünürlük yarıçapı</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>İşaretler bu uzaklığın yarısından itibaren solmaya başlar ve seçilen yarıçapa ulaşıldığında kaybolur.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>Temel işaret saydamlığı (%)</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>%0 değerinde yakındaki işaretler opaktır. %100 değerinde görünmezler.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>Mat</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>Çerçeveli</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>Ayar paneli stili</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>Standart</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>Mat</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>Çerçeveli</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>Oyun stili</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>Mesafeyle soluklaşma</Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>Görüş kaybolduğunda soluklaşma</Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>
+</infotexts>

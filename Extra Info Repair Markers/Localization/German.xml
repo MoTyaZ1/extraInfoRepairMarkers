@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="German" nowhitespace="false" translatedname="Deutsch">
+  <MoreInfoRepair.Hud.Enabled>Reparatur · An</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Reparatur · Aus</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Mod deaktiviert</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Vorübergehend</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Zum Verschieben ziehen</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Schaltet die Reparaturmarkierungen der Mod ein oder aus. Bei ausgeblendeter Mod-Anzeige zeigt das Spiel seine Standardmarkierungen.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Einstellungen der Reparaturmarkierungen</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Ziehe die Schaltfläche für Reparaturmarkierungen. Mit Rechtsklick oder Esc brichst du ab.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Reparaturmarkierungen</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Per Taste</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Zeigt die Markierungen der Mod nur beim Halten der zugewiesenen Taste. Die Standardmarkierungen sind in diesem Modus ausgeblendet.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>Nur bei freier Sicht</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Zeigt eine Markierung nur, wenn deine Figur das Gerät direkt sehen kann. Durchsichtiges Glas verdeckt die Markierung nicht.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Nur im U-Boot</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Blendet die Anzeige außerhalb eines U-Boots aus.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Markierungen am Bildschirmrand</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Zeigt am Bildschirmrand ein Zahnrad mit einem Pfeil in Richtung des beschädigten Geräts.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Taste</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Klicke hier und drücke eine neue Taste. Mit Esc brichst du ab.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Taste drücken …</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.KeyLeft>[key] links</MoreInfoRepair.Panel.KeyLeft>
+  <MoreInfoRepair.Panel.KeyRight>[key] rechts</MoreInfoRepair.Panel.KeyRight>
+  <MoreInfoRepair.Panel.Move>Leiste verschieben</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Position zurücksetzen</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>Mod aktivieren</Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>Stil der HUD-Schaltfläche</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Standard</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Klassisch (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Reparatur: AN</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Reparatur: AUS</MoreInfoRepair.Legacy.Hidden>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>Größe der HUD-Schaltfläche</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>75%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>100%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>125%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>150%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>Sichtbarkeitsradius der Reparaturmarkierungen</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>Ab der Hälfte dieser Entfernung verblassen die Markierungen. Am eingestellten Radius verschwinden sie.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>Grundtransparenz der Markierungen (%)</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>Bei 0 % sind Markierungen in der Nähe undurchsichtig. Bei 100 % sind sie unsichtbar.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>Matt</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>Kontur</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>Stil des Einstellungsfensters</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>Standard</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>Matt</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>Kontur</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>Spieloptik</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>Mit Entfernung ausblenden</Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>Bei Sichtverlust ausblenden</Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>
+</infotexts>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Polish" nowhitespace="false" translatedname="Polski">
+  <MoreInfoRepair.Hud.Enabled>Naprawa · Wł.</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Naprawa · Wył.</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Mod wyłączony</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Chwilowo</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Przeciągnij</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Włącza lub wyłącza znaczniki moda. Gdy są wyłączone, gra wyświetla standardowe znaczniki naprawy.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Ustawienia znaczników naprawy</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Przeciągnij przycisk znaczników naprawy. Naciśnij Esc lub kliknij prawym przyciskiem myszy, aby anulować.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Znaczniki naprawy</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Tryb klawisza skrótu</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Znaczniki moda pojawiają się tylko podczas przytrzymywania przypisanego klawisza. W tym trybie standardowe znaczniki są ukryte.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>Wymagaj widoczności</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Pokazuje znacznik tylko wtedy, gdy postać widzi urządzenie bezpośrednio. Przezroczyste szyby nie zasłaniają znaczników.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Tylko wewnątrz okrętu</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Ukrywa znaczniki, gdy postać znajduje się poza okrętem podwodnym.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Znaczniki poza ekranem</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Wyświetla przy krawędzi ekranu koło zębate ze strzałką wskazującą uszkodzone urządzenie.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Klawisz skrótu</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Kliknij i naciśnij nowy klawisz. Esc anuluje zmianę.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Naciśnij klawisz…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.KeyLeft>Lewy [key]</MoreInfoRepair.Panel.KeyLeft>
+  <MoreInfoRepair.Panel.KeyRight>Prawy [key]</MoreInfoRepair.Panel.KeyRight>
+  <MoreInfoRepair.Panel.Move>Przenieś pasek</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Resetuj pozycję</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>Włącz mod</Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>Styl przycisku HUD</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Standardowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Stary (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Naprawa: wł.</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Naprawa: wył.</MoreInfoRepair.Legacy.Hidden>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>Rozmiar przycisku HUD</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>75%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>100%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>125%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>150%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>Promień widoczności znaczników naprawy</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>Znaczniki zaczynają zanikać w połowie wybranego promienia i znikają na jego granicy.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>Podstawowa przezroczystość znaczników (%)</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>Przy 0% pobliskie znaczniki są nieprzezroczyste. Przy 100% są niewidoczne.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>Matowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>Konturowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>Styl panelu ustawień</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>Standardowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>Matowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>Konturowy</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>Styl gry</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>Zanikanie wraz z odległością</Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>Zanikanie po utracie widoczności</Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>
+</infotexts>

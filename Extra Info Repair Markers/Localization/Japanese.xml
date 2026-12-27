@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="Japanese" nowhitespace="true" translatedname="日本語">
+  <MoreInfoRepair.Hud.Enabled>修理 · 表示</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>修理 · 非表示</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>MOD無効</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>一時表示</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>ドラッグして移動</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>MODの修理マーカーの表示を切り替えます。MODのマーカーを非表示にすると、ゲーム標準の修理マーカーが表示されます。</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>修理マーカーの設定</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>修理マーカーのボタンをドラッグします。右クリックまたはEscでキャンセルします。</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>修理マーカー</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>キーで表示</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>割り当てたキーを押している間だけMODの修理マーカーを表示します。このモードではゲーム標準の修理マーカーは非表示になります。</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>視線が通る機器のみ</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>キャラクターが直接見える機器にだけマーカーを表示します。透明なガラスはマーカーを遮りません。</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>潜水艦内のみ</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>キャラクターが潜水艦の外にいるときは表示を隠します。</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>画面外マーカー</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>画面の端に歯車と矢印を表示し、損傷した機器の方向を示します。</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>キー</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>クリックして新しいキーを押します。Escでキャンセルします。</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>キーを押す…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.KeyLeft>左 [key]</MoreInfoRepair.Panel.KeyLeft>
+  <MoreInfoRepair.Panel.KeyRight>右 [key]</MoreInfoRepair.Panel.KeyRight>
+  <MoreInfoRepair.Panel.Move>ツールバーを移動</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>位置をリセット</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>MODを有効にする</Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>HUDボタンのスタイル</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>標準</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>旧式 (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>修理：オン</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>修理：オフ</MoreInfoRepair.Legacy.Hidden>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>HUDボタンのサイズ</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>75%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>100%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>125%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>150%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>修理マーカーの表示範囲</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>設定距離の半分からマーカーが薄くなり、設定した範囲の端で消えます。</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>マーカーの基本透明度 (%)</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>0%では近くのマーカーが不透明になります。100%では表示されません。</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>マット</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>枠線</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>設定パネルのスタイル</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>標準</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>マット</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>枠線</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>ゲーム内UI風</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>距離に応じてフェードアウト</Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>視線が遮られたときにフェードアウト</Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>
+</infotexts>

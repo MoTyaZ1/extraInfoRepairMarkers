@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <MoreInfoRepair.Hud.Enabled>Repair · On</MoreInfoRepair.Hud.Enabled>
+  <MoreInfoRepair.Hud.Hidden>Repair · Off</MoreInfoRepair.Hud.Hidden>
+  <MoreInfoRepair.Hud.Disabled>Mod disabled</MoreInfoRepair.Hud.Disabled>
+  <MoreInfoRepair.Hud.Hotkey>Temporary</MoreInfoRepair.Hud.Hotkey>
+  <MoreInfoRepair.Hud.Move>Drag to move</MoreInfoRepair.Hud.Move>
+  <MoreInfoRepair.Hud.ToggleTip>Toggle the mod's repair markers. The game shows its standard markers when the mod overlay is off.</MoreInfoRepair.Hud.ToggleTip>
+  <MoreInfoRepair.Hud.SettingsTip>Repair marker settings</MoreInfoRepair.Hud.SettingsTip>
+  <MoreInfoRepair.Hud.MoveTip>Drag the repair marker button. Right-click or press Esc to cancel.</MoreInfoRepair.Hud.MoveTip>
+  <MoreInfoRepair.Panel.Title>Repair markers</MoreInfoRepair.Panel.Title>
+  <MoreInfoRepair.Panel.Enable>Hotkey mode</MoreInfoRepair.Panel.Enable>
+  <MoreInfoRepair.Panel.EnableTip>Show the mod's markers only while the assigned key is held. Standard repair markers are hidden in this mode.</MoreInfoRepair.Panel.EnableTip>
+  <MoreInfoRepair.Panel.LineOfSight>Require line of sight</MoreInfoRepair.Panel.LineOfSight>
+  <MoreInfoRepair.Panel.LineOfSightTip>Show a marker only when your character can see the device directly. Transparent glass does not block markers.</MoreInfoRepair.Panel.LineOfSightTip>
+  <MoreInfoRepair.Panel.OnlySub>Only while on a submarine</MoreInfoRepair.Panel.OnlySub>
+  <MoreInfoRepair.Panel.OnlySubTip>Hide the overlay when your character is outside a submarine.</MoreInfoRepair.Panel.OnlySubTip>
+  <MoreInfoRepair.Panel.Offscreen>Off-screen markers</MoreInfoRepair.Panel.Offscreen>
+  <MoreInfoRepair.Panel.OffscreenTip>Show a gear and arrow near the edge of the screen pointing to a damaged device.</MoreInfoRepair.Panel.OffscreenTip>
+  <MoreInfoRepair.Panel.Hotkey>Hotkey</MoreInfoRepair.Panel.Hotkey>
+  <MoreInfoRepair.Panel.HotkeyTip>Click and press a new key. Esc cancels.</MoreInfoRepair.Panel.HotkeyTip>
+  <MoreInfoRepair.Panel.PressKey>Press a key…</MoreInfoRepair.Panel.PressKey>
+  <MoreInfoRepair.Panel.KeyLeft>Left [key]</MoreInfoRepair.Panel.KeyLeft>
+  <MoreInfoRepair.Panel.KeyRight>Right [key]</MoreInfoRepair.Panel.KeyRight>
+  <MoreInfoRepair.Panel.Move>Move toolbar</MoreInfoRepair.Panel.Move>
+  <MoreInfoRepair.Panel.Reset>Reset position</MoreInfoRepair.Panel.Reset>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>Enable mod</Extra_x0020_Info_x0020_Repair_x0020_Markers.ModEnabled.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>HUD button style</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>Standard</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>Old (0.4.2)</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Legacy.DisplayName>
+  <MoreInfoRepair.Legacy.Enabled>Repair: ON</MoreInfoRepair.Legacy.Enabled>
+  <MoreInfoRepair.Legacy.Hidden>Repair: OFF</MoreInfoRepair.Legacy.Hidden>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>HUD button size</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>75%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Small.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>100%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Normal.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>125%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.Large.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>150%</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonSize.ExtraLarge.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>Repair marker visibility radius</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>Markers start fading at half this distance and disappear at the selected radius.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerFadeRadius.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>Base marker transparency (%)</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>At 0%, nearby markers are opaque. At 100%, they are invisible.</Extra_x0020_Info_x0020_Repair_x0020_Markers.MarkerTransparency.Tooltip>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>Matte</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>Outline</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudButtonStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>Settings panel style</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>Standard</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.New.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>Matte</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Matte.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>Outline</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Outline.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>Game style</Extra_x0020_Info_x0020_Repair_x0020_Markers.HudPanelStyle.Health.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>Fade with distance</Extra_x0020_Info_x0020_Repair_x0020_Markers.DistanceFade.DisplayName>
+  <Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>Fade when line of sight is lost</Extra_x0020_Info_x0020_Repair_x0020_Markers.VisibilityFade.DisplayName>
+</infotexts>

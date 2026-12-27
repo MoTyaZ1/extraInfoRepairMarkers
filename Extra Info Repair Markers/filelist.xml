@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Extra Info Repair Markers" modversion="1.1.6" corepackage="False" steamworkshopid="3755568522" gameversion="1.15.41.0" altnames="More Info Repair" AccentColor="{R:255 G:255 B:255 A:255}">
+  <PluginInfo file="%ModDir%/PluginInfo.xml" />
+  <Text file="%ModDir%/Localization/English.xml" />
+  <Text file="%ModDir%/Localization/Russian.xml" />
+  <Text file="%ModDir%/Localization/SimplifiedChinese.xml" />
+  <Text file="%ModDir%/Localization/CastilianSpanish.xml" />
+  <Text file="%ModDir%/Localization/LatinamericanSpanish.xml" />
+  <Text file="%ModDir%/Localization/BrazilianPortuguese.xml" />
+  <Text file="%ModDir%/Localization/Polish.xml" />
+  <Text file="%ModDir%/Localization/German.xml" />
+  <Text file="%ModDir%/Localization/French.xml" />
+  <Text file="%ModDir%/Localization/Turkish.xml" />
+  <Text file="%ModDir%/Localization/TraditionalChinese.xml" />
+  <Text file="%ModDir%/Localization/Japanese.xml" />
+  <Text file="%ModDir%/Localization/Korean.xml" />
+</contentpackage>
